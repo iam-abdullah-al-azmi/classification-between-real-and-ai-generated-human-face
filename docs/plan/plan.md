@@ -1,12 +1,18 @@
 # Plan
 
-In this project, we will be learn how we can use the computer vision and how to
-utilize this knowledge to perform segmentation task.
+In this project, we will learn how we can use computer vision and how to utilize
+this knowledge to perform a segmentation task.
 
-There, we will not be using any library, rather, we will develop our codebase from
-scratch. The reason is that if you only use the codebase, your fundamental will
-not be strong. That's why we will learn the concept first and then we will use
-them in the codebase.
+There, we will not be using any library; rather, we will develop our codebase from
+scratch. The reason is that if you only use the library, then your fundamentals
+will not be strong. That's why we will learn the concepts first, and then we will
+use them to build our codebase.
+
+As I said in the previous paragraph, developing the codebase from scratch is very
+good. But the problem here is that developing the machine learning model from scratch
+is a bit of a luxury and tedious job in our current situation. But if you are also
+interested in building the model from scratch, then I can help with that. Also,
+if you are not interested, then for model development we will depend on the libraries.
 
 ## Task
 
